@@ -1,0 +1,7 @@
+<resources>
+    <string-array name="statuts_tache">
+        <item>À faire</item>
+        <item>En cours</item>
+        <item>Terminée</item>
+    </string-array>
+</resources>

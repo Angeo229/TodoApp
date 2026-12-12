@@ -1,0 +1,29 @@
+
+<resources>
+    <string name="app_name">TodoApp</string>
+    <string name="titre_application">Todo List</string>
+    <string name="indice_titre">Titre de la tâche</string>
+    <string name="ajouter">Ajouter</string>
+    <string name="liste_taches">Liste des tâches</string>
+
+    <string name="ajouter_tache_titre">Ajouter une tâche</string>
+    <string name="label_titre_tache">Titre de la tâche</string>
+    <string name="hint_titre_tache">Entrer le titre</string>
+    <string name="label_description">Description</string>
+    <string name="hint_description">Décrire la tâche</string>
+    <string name="label_date_limite">Date limite</string>
+    <string name="choisir_date">Choisir une date</string>
+    <string name="label_statut">Statut</string>
+    <string name="enregistrer">Enregistrer</string>
+    <string name="annuler">Annuler</string>
+
+    <string name="details_tache_titre">Détails de la tâche</string>
+    <string name="detail_date">Date limite</string>
+    <string name="detail_description">Description</string>
+    <string name="detail_statut">Statut</string>
+    <string name="retour">Retour</string>
+    <string name="valeur_date">Non définie</string>
+    <string name="valeur_statut">À faire</string>
+
+    <string name="modifier_statut">Modifier le statut</string>
+</resources>
