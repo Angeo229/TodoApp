@@ -54,29 +54,29 @@ Les objectifs spécifiques sont :
 
 Les principaux fichiers du projet sont :
 
-
+|-----------------------------|------------------------------------------------------|
 |          Fichier            |                       Rôle                           |
-
+|-----------------------------|------------------------------------------------------|
 |  MainActivity.kt            | Gère l'écran principal et l'affichage des tâches     |
-
+|-----------------------------|------------------------------------------------------|
 |  AjoutTacheActivity.kt      | Gère l'ajout de nouvelles tâches                     |
-
+|-----------------------------|------------------------------------------------------|
 |  DetailsTacheActivity.kt    | Affiche les détails et permet de modifier le statut  |
-
+|-----------------------------|------------------------------------------------------|
 |  DatabaseHelper.kt          | Gère la création et les opérations sur la base SQLite|
-
+|-----------------------------|------------------------------------------------------|
 |  Tache.kt                   | Définit le modèle de données d'une tâche             |
-
+|-----------------------------|------------------------------------------------------|
 |  activity_main.xml          | Définit l'interface principale                       |
-
+|-----------------------------|------------------------------------------------------|
 |  activity_ajout_tache.xml   | Définit l'interface d'ajout                          |
-
+|-----------------------------|------------------------------------------------------|
 |  activity_details_tache.xml | Définit l'interface des détails                      |
-
+|-----------------------------|------------------------------------------------------|
 |  strings.xml                | Contient les textes de l'application                 |
-
+|-----------------------------|------------------------------------------------------|
 |  arrays.xml                 | Contient les différents statuts disponibles          |
-
+|-----------------------------|------------------------------------------------------|
 
 ## 6. Base de données
 
@@ -86,19 +86,19 @@ La table utilisée est `taches`.
 
 Elle contient les champs suivants :
 
-
+|-------------|----------|---------------------------------|
 |    Champ    |   Type   |           Description           |
-
+|-------------|----------|---------------------------------|
 | id          | INTEGER  | Identifiant unique de la tâche  |
-
+|-------------|----------|---------------------------------|
 | titre       | TEXT     | Titre de la tâche               |
-
+|-------------|----------|---------------------------------|
 | description | TEXT     | Description de la tâche         |
-
+|-------------|----------|---------------------------------|
 | date_limite | TEXT     | Date limite de réalisation      |
-
+|-------------|----------|---------------------------------|
 | statut      | TEXT     | État actuel de la tâche         |
-
+|-------------|----------|---------------------------------|
 
 Les statuts disponibles sont :
 - À faire
@@ -125,12 +125,6 @@ Pour installer et exécuter le projet :
 5. Consulter ses détails si nécessaire.
 6. Modifier son statut ou utiliser la case à cocher.
 7. Supprimer la tâche lorsqu'elle n'est plus nécessaire.
-
-## Vidéo de présentation
-
-La vidéo ci-dessous présente le fonctionnement de l'application TodoApp, ses différentes interfaces, l'organisation du code et le mécanisme de mise à jour du statut des tâches.
-
-[Regarder la vidéo de présentation de TodoApp](https://drive.google.com/file/d/16EZsAwgS8anwlPLgCu8UPZDIJe8mc5xG/view?usp=drive_link)
 
 ## 9. Conclusion
 
