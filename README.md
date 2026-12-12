@@ -126,6 +126,12 @@ Pour installer et exécuter le projet :
 6. Modifier son statut ou utiliser la case à cocher.
 7. Supprimer la tâche lorsqu'elle n'est plus nécessaire.
 
+## Vidéo de présentation
+
+La vidéo ci-dessous présente le fonctionnement de l'application TodoApp, ses différentes interfaces, l'organisation du code et le mécanisme de mise à jour du statut des tâches.
+
+[Regarder la vidéo de présentation de TodoApp](https://drive.google.com/file/d/16EZsAwgS8anwlPLgCu8UPZDIJe8mc5xG/view?usp=drive_link)
+
 ## 9. Conclusion
 
 La réalisation de TodoApp a permis de mettre en pratique plusieurs notions de programmation Android, notamment l'utilisation de Kotlin, la conception d'interfaces XML, la navigation entre plusieurs activités et la gestion d'une base de données SQLite.
